@@ -5,7 +5,7 @@ Things to add / demo:
 * Financial indicator (in a Web Worker)
 * Offscreen canvas
 * A slightly richer UI:
- * Volume series
- * Navigator?
- * Current price indicator?
+  * Volume series
+  * Navigator?
+  * Current price indicator?
 
